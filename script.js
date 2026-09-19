@@ -422,8 +422,7 @@ async function initTHMWidget() {
         Ver perfil completo →
       </a>`;
 
-    // Animar la barra (ajustá el % según tu percentil real)
-    
+    // Animar la barra
   }
 }
 
